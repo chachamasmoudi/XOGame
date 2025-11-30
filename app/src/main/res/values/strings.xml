@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Jeu X-O</string>
+    <string name="player_x_name">Nom du Joueur X:</string>
+    <string name="player_o_name">Nom du Joueur O:</string>
+    <string name="first_player">Premier joueur:</string>
+    <string name="game_count">Nombre de parties:</string>
+    <string name="play">Jouer</string>
+    <string name="rules">Principe du jeu</string>
+    <string name="scores">Scores du dernier tournoi</string>
+    <string name="enter_names">Veuillez entrer les noms des deux joueurs</string>
+</resources>
